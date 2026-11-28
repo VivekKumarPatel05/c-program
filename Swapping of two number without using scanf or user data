@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main ()
+{
+   //swpping of two numbers without using scanf
+    float a = 12.5, b = 45.75, temp;
+    temp = a;
+    a = b;
+    b = temp;
+    printf("After Swappig:\n");
+    printf("a = %.2f\n", a);
+    printf("b = %.2f", b);
+    
+    return 0;
+}
+//output : a= 45.75
+//        b = 12.50
